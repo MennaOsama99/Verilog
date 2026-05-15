@@ -1,0 +1,144 @@
+{C:/Users/Pavalion/Downloads/Telegram Desktop/single_risc (3)/single_risc/Register_File.v} {1 {vlog -work work -stats=none {C:/Users/Pavalion/Downloads/Telegram Desktop/single_risc (3)/single_risc/Register_File.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module Register_File
+
+Top level modules:
+	Register_File
+
+} {} {}} {C:/Users/Pavalion/Downloads/Telegram Desktop/single_risc (3)/single_risc/Mux_2x1.v} {1 {vlog -work work -stats=none {C:/Users/Pavalion/Downloads/Telegram Desktop/single_risc (3)/single_risc/Mux_2x1.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module Mux_2x1
+
+Top level modules:
+	Mux_2x1
+
+} {} {}} {C:/Users/Pavalion/Downloads/Telegram Desktop/single_risc (3)/single_risc/RISC_V.v} {1 {vlog -work work -stats=none {C:/Users/Pavalion/Downloads/Telegram Desktop/single_risc (3)/single_risc/RISC_V.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module RISC_V
+
+Top level modules:
+	RISC_V
+
+} {} {}} {C:/Users/Pavalion/Downloads/Telegram Desktop/single_risc (3)/single_risc/ALU_Decoder.v} {1 {vlog -work work -stats=none {C:/Users/Pavalion/Downloads/Telegram Desktop/single_risc (3)/single_risc/ALU_Decoder.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module ALU_Decoder
+
+Top level modules:
+	ALU_Decoder
+
+} {} {}} {C:/Users/Pavalion/Downloads/Telegram Desktop/single_risc (3)/single_risc/Control_Unit.v} {1 {vlog -work work -stats=none {C:/Users/Pavalion/Downloads/Telegram Desktop/single_risc (3)/single_risc/Control_Unit.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module Control_Unit
+
+Top level modules:
+	Control_Unit
+
+} {} {}} {C:/Users/Pavalion/Downloads/Telegram Desktop/single_risc (3)/single_risc/Adder.v} {1 {vlog -work work -stats=none {C:/Users/Pavalion/Downloads/Telegram Desktop/single_risc (3)/single_risc/Adder.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module Adder
+
+Top level modules:
+	Adder
+
+} {} {}} {C:/Users/Pavalion/Downloads/Telegram Desktop/single_risc (3)/single_risc/Main_Decoder.v} {1 {vlog -work work -stats=none {C:/Users/Pavalion/Downloads/Telegram Desktop/single_risc (3)/single_risc/Main_Decoder.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module Main_Decoder
+
+Top level modules:
+	Main_Decoder
+
+} {} {}} {C:/Users/Pavalion/Downloads/Telegram Desktop/single_risc (3)/single_risc/Instruction_Memory.v} {1 {vlog -work work -stats=none {C:/Users/Pavalion/Downloads/Telegram Desktop/single_risc (3)/single_risc/Instruction_Memory.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module Instruction_Memory
+
+Top level modules:
+	Instruction_Memory
+
+} {} {}} {C:/Users/Pavalion/Downloads/Telegram Desktop/single_risc (3)/single_risc/single_risc_v_tb.v} {1 {vlog -work work -stats=none {C:/Users/Pavalion/Downloads/Telegram Desktop/single_risc (3)/single_risc/single_risc_v_tb.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module single_risc_v_tb
+
+Top level modules:
+	single_risc_v_tb
+
+} {} {}} {C:/Users/Pavalion/Downloads/Telegram Desktop/single_risc (3)/single_risc/max_2x_1bit.v} {1 {vlog -work work -stats=none {C:/Users/Pavalion/Downloads/Telegram Desktop/single_risc (3)/single_risc/max_2x_1bit.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module max_2x_1bit
+
+Top level modules:
+	max_2x_1bit
+
+} {} {}} {C:/Users/Pavalion/Downloads/Telegram Desktop/single_risc (3)/single_risc/logic.v} {1 {vlog -work work -stats=none {C:/Users/Pavalion/Downloads/Telegram Desktop/single_risc (3)/single_risc/logic.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module logic
+
+Top level modules:
+	logic
+
+} {} {}} {C:/Users/Pavalion/Downloads/Telegram Desktop/single_risc (3)/single_risc/Decoder.v} {1 {vlog -work work -stats=none {C:/Users/Pavalion/Downloads/Telegram Desktop/single_risc (3)/single_risc/Decoder.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module Decoder
+
+Top level modules:
+	Decoder
+
+} {} {}} {C:/Users/Pavalion/Downloads/Telegram Desktop/single_risc (3)/single_risc/Mux3x1.v} {1 {vlog -work work -stats=none {C:/Users/Pavalion/Downloads/Telegram Desktop/single_risc (3)/single_risc/Mux3x1.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module Mux3x1
+
+Top level modules:
+	Mux3x1
+
+} {} {}} {C:/Users/Pavalion/Downloads/Telegram Desktop/single_risc (3)/single_risc/FPU_Decoder.v} {1 {vlog -work work -stats=none {C:/Users/Pavalion/Downloads/Telegram Desktop/single_risc (3)/single_risc/FPU_Decoder.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module FPU_Decoder
+
+Top level modules:
+	FPU_Decoder
+
+} {} {}} {C:/Users/Pavalion/Downloads/Telegram Desktop/single_risc (3)/single_risc/Extend.v} {1 {vlog -work work -stats=none {C:/Users/Pavalion/Downloads/Telegram Desktop/single_risc (3)/single_risc/Extend.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module Extend
+
+Top level modules:
+	Extend
+
+} {} {}} C:/Users/Pavalion/Desktop/Design/mul_div.v {2 {vlog -work work -stats=none {C:\Users\Pavalion\Desktop\Design\mul_div.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module mul_div
+** Warning: C:\Users\Pavalion\Desktop\Design\mul_div.v(41): (vlog-2697) MSB 30 of part-select into 'exp_result' is out of bounds.
+** Warning: C:\Users\Pavalion\Desktop\Design\mul_div.v(41): (vlog-2697) LSB 23 of part-select into 'exp_result' is out of bounds.
+
+Top level modules:
+	mul_div
+
+} {} {}} {C:/Users/Pavalion/Downloads/Telegram Desktop/single_risc (3)/single_risc/ALU.v} {1 {vlog -work work -stats=none {C:/Users/Pavalion/Downloads/Telegram Desktop/single_risc (3)/single_risc/ALU.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module ALU
+
+Top level modules:
+	ALU
+
+} {} {}} C:/Users/Pavalion/Desktop/Design/final.v {2 {vlog -work work -stats=none C:/Users/Pavalion/Desktop/Design/final.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module final
+** Warning: C:/Users/Pavalion/Desktop/Design/final.v(309): (vlog-2182) 'k' might be read before written in always_comb or always @* block.
+
+Top level modules:
+	final
+
+} {} {}} {C:/Users/Pavalion/Downloads/Telegram Desktop/single_risc (3)/single_risc/Data_Memory.v} {1 {vlog -work work -stats=none {C:/Users/Pavalion/Downloads/Telegram Desktop/single_risc (3)/single_risc/Data_Memory.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module Data_Memory
+
+Top level modules:
+	Data_Memory
+
+} {} {}} {C:/Users/Pavalion/Downloads/Telegram Desktop/single_risc (3)/single_risc/PC.v} {1 {vlog -work work -stats=none {C:/Users/Pavalion/Downloads/Telegram Desktop/single_risc (3)/single_risc/PC.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module PC
+
+Top level modules:
+	PC
+
+} {} {}}
